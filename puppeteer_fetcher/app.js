@@ -102,4 +102,6 @@ function exportJSON(fileData) {
 }
 
 await setup();
+let fileData = await fetchFileData(3);
+console.log(fileData.length);
 await browser.close();
