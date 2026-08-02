@@ -16,9 +16,6 @@ const fileData4 = await fetchData(cookieStr, null, null);
 const fileData5 = await fetchData(cookieStr, 12, '12312311123');
 const fileData6 = await fetchData(cookieStr, null, '13978726');
 
-console.log();
-
-
 async function fetchData(cookieStr, countParam, afterParam) {
   let fileData = null;
 
