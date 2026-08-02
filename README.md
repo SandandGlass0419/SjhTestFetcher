@@ -10,4 +10,4 @@
 > *// .env*\
 > USER_ID = 'your_user_id'  (당연히 [세종고](https://seoulsejong.sen.hs.kr) 꺼)\
 > PASSWORD = 'your_password'
-4. `node app.js`
+5. `node app.js`
